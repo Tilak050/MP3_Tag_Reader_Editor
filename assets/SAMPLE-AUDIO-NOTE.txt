@@ -1,0 +1,5 @@
+sample.mp3 is an original, locally synthesized short melody encoded as MP3.
+It was generated for this portfolio project; it is not a commercial recording
+or a copy of an existing song. The MP3 contains an ID3v2.4.0 tag.
+Initial frames: TIT2, TPE1, TALB, COMM. Year and genre are intentionally
+omitted so automated tests can verify adding those frames.
